@@ -192,7 +192,7 @@
     <h1>Challenge Data 2026</h1>
     <ul class="facts">
       <li><b>Groupes 1 à 28</b>Sur place, jeudi 3 et vendredi 4 décembre</li>
-      <li><b>Groupes D1 à D3</b>À la maison, lundi 30 nov. et mardi 1<sup>er</sup> déc.</li>
+      <li><b>Groupes D1 à D3</b>À la maison, du lundi 30 nov. au mercredi 2 déc.</li>
       <li><b>Crédits</b>1 ECTS</li>
       <li><b>Outils</b>Python (Colab) + Canva</li>
     </ul>
@@ -275,11 +275,11 @@
         </div>
         <div class="card">
           <span class="tag">Groupes D1 à D3 — promotion Droit-Éco</span>
-          <h3>À la maison — lundi 30 novembre et mardi 1<sup>er</sup> décembre</h3>
+          <h3>À la maison — du lundi 30 novembre au mercredi 2 décembre</h3>
           <p>Devoir de groupe à distance, sans séance en amphi et sans soutenance. Vous vous organisez
           comme vous le souhaitez sur les deux jours.</p>
           <p><b>Thème communiqué</b> lundi 30 novembre au matin, par mail.</p>
-          <p><b>Dépôt</b> mardi 1<sup>er</sup> décembre à 21h.</p>
+          <p><b>Dépôt</b> mercredi 2 décembre à 18h.</p>
         </div>
       </div>
     </div>
@@ -349,15 +349,16 @@
       concerne, poster déjà ouvert en PDF sur un ordinateur chargé. Un groupe absent à son tour passe en fin de bloc,
       hors classement pour les prix.</p>
 
-      <h3>Groupes D1 à D3 — lundi 30 novembre et mardi 1<sup>er</sup> décembre</h3>
+      <h3>Groupes D1 à D3 — du lundi 30 novembre au mercredi 2 décembre</h3>
       <div class="table-wrap">
         <table>
           <thead><tr><th>Moment</th><th>Activité</th></tr></thead>
           <tbody>
             <tr class="milestone"><td class="time">Lundi, matin</td><td><b>Lancement :</b> vous recevez votre thème et le jeu de données par mail</td></tr>
             <tr><td class="time">Lundi</td><td>Question choisie, chargement, nettoyage documenté, contrôle des données</td></tr>
-            <tr><td class="time">Mardi</td><td>Tableau de comparaison, graphiques finaux, assemblage du poster, revue critique du brouillon par une IA</td></tr>
-            <tr class="deadline"><td class="time">Mardi, 21h00</td><td><b>Dépôt définitif :</b> poster, notebook, carnet de bord</td></tr>
+            <tr><td class="time">Mardi</td><td>Tableau de comparaison, graphiques finaux</td></tr>
+            <tr><td class="time">Mercredi</td><td>Assemblage du poster, revue critique du brouillon par une IA</td></tr>
+            <tr class="deadline"><td class="time">Mercredi, 18h00</td><td><b>Dépôt définitif :</b> poster, notebook, carnet de bord</td></tr>
           </tbody>
         </table>
       </div>
@@ -371,8 +372,8 @@
   <section id="livrables">
     <div class="wrap">
       <h2>Ce que vous rendez</h2>
-      <p class="lede">Trois fichiers, déposés à 21h le dernier jour de votre format — jeudi 3 décembre pour les
-      groupes 1 à 28, mardi 1<sup>er</sup> décembre pour les groupes D1 à D3. Nommez-les avec le code de votre
+      <p class="lede">Trois fichiers, déposés à la fin de votre format — jeudi 3 décembre à 21h pour les
+      groupes 1 à 28, mercredi 2 décembre à 18h pour les groupes D1 à D3. Nommez-les avec le code de votre
       groupe : <code>G07_poster.pdf</code>, <code>G07_notebook.ipynb</code>, <code>G07_carnet.pdf</code> pour le
       groupe 7, <code>D2_poster.pdf</code> et ainsi de suite pour le groupe D2. Un seul dépôt par groupe,
       et aucun envoi par mail.</p>
@@ -463,6 +464,27 @@
       <p style="margin-top:1rem">À la soutenance, le jury interroge un membre du groupe au hasard sur une ligne
       de code ou une décision du notebook. Une ligne que personne ne sait expliquer coûte des points. Pour les
       groupes D1 à D3, c'est le carnet de bord qui tient ce rôle : il doit nommer qui a écrit quoi.</p>
+
+      <h3>Le journal IA, concrètement</h3>
+      <p>Il ne s'agit pas de déclarer que vous avez utilisé une IA, mais de montrer ce que vous en avez fait.
+      Chaque entrée dit quatre choses : <b>quand, ce que vous avez demandé, ce que vous avez fait de la réponse,
+      et pourquoi</b>.</p>
+      <p>Trois entrées au minimum, dont <b>au moins une où l'IA s'est trompée et où vous l'avez vu</b>. C'est celle
+      qui compte le plus : elle prouve que vous avez lu la réponse au lieu de la coller.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Moment</th><th>Outil</th><th>Demande</th><th>Gardé ou corrigé</th><th>Ce qui s'est passé</th></tr></thead>
+        <tbody>
+          <tr><td class="time">Lundi 14h</td><td>ChatGPT</td><td>« Pourquoi ma jointure perd 2 000 lignes ? »</td><td>Refusé</td><td>Proposait <code>how="left"</code> pour ne plus en perdre. On a refusé : ça masquait le problème au lieu de l'expliquer. On a cherché quelles communes manquaient, et pourquoi.</td></tr>
+          <tr><td class="time">Lundi 17h</td><td>Claude</td><td>« Écris le code qui somme les dépenses par catégorie »</td><td>Corrigé</td><td>Sommait la borne supérieure sans voir que la tranche la plus haute est ouverte. Repéré parce que le total valait <code>inf</code>.</td></tr>
+          <tr><td class="time">Mardi 10h</td><td>ChatGPT</td><td>« Relis ce paragraphe de conclusion »</td><td>Gardé en partie</td><td>Avait remplacé « associé à » par « entraîne ». On a remis « associé à » : nos données ne montrent pas d'effet.</td></tr>
+        </tbody>
+      </table></div>
+      <p style="margin-top:0.75rem;color:var(--ink-soft)">Ne comptent pas : « on a utilisé l'IA pour le code »,
+      trop vague pour qu'on sache ce que vous avez vérifié ; ni une entrée où vous avez tout gardé sans rien contrôler.
+      Une entrée honnête où vous avez gardé la réponse telle quelle vaut mieux qu'une entrée inventée — mais il en
+      faut au moins une où vous avez repris la main.</p>
+      <p>Et la revue du poster : demandez à une IA les trois faiblesses de votre brouillon, notez-les, puis dites
+      ce que vous avez changé, ce que vous avez refusé, et pourquoi.</p>
     </div>
   </section>
 
